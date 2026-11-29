@@ -1,2 +1,32 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20"><DataProcessor uuid="8eb5b336-8572-5966-ba64-cfec833d659f"><InternalInfo><xr:GeneratedType name="DataProcessorObject.СформироватьТурнирнуюСетку" category="Object"><xr:TypeId>2aded501-b085-558f-b817-5727f0df9b79</xr:TypeId><xr:ValueId>f83145f0-280c-58f9-9d4b-26a6a5820a63</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="DataProcessorManager.СформироватьТурнирнуюСетку" category="Manager"><xr:TypeId>60add3d3-1868-5dc1-b48b-85fbe9d04152</xr:TypeId><xr:ValueId>3cc3fbe7-5b00-5628-a245-6e8ab38ffa60</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>СформироватьТурнирнуюСетку</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Сформировать турнирную сетку</v8:content></v8:item></Synonym><Comment/><UseStandardCommands>true</UseStandardCommands><DefaultForm/><AuxiliaryForm/></Properties><ChildObjects></ChildObjects></DataProcessor></MetaDataObject>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<DataProcessor uuid="8eb5b336-8572-5966-ba64-cfec833d659f">
+		<InternalInfo>
+			<xr:GeneratedType name="DataProcessorObject.СформироватьТурнирнуюСетку" category="Object">
+				<xr:TypeId>2aded501-b085-558f-b817-5727f0df9b79</xr:TypeId>
+				<xr:ValueId>f83145f0-280c-58f9-9d4b-26a6a5820a63</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="DataProcessorManager.СформироватьТурнирнуюСетку" category="Manager">
+				<xr:TypeId>60add3d3-1868-5dc1-b48b-85fbe9d04152</xr:TypeId>
+				<xr:ValueId>3cc3fbe7-5b00-5628-a245-6e8ab38ffa60</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>СформироватьТурнирнуюСетку</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Сформировать турнирную сетку</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm/>
+			<AuxiliaryForm/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects/>
+	</DataProcessor>
+</MetaDataObject>

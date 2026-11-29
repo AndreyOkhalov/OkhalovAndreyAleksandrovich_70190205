@@ -246,8 +246,61 @@
 			<InterfaceCompatibilityMode>Taxi</InterfaceCompatibilityMode>
 			<DatabaseTablespacesUseMode>DontUse</DatabaseTablespacesUseMode>
 			<CompatibilityMode>Version8_3_27</CompatibilityMode>
-			<ManagedApplicationModule>true</ManagedApplicationModule><DefaultConstantsForm/>
+			<DefaultConstantsForm/>
 		</Properties>
-		<ChildObjects><Language>Русский</Language><Constant>ШагНачисленияБаллов</Constant><Constant>НаименованиеСоревнований</Constant><Subsystem>СправочникиСпорта</Subsystem><Subsystem>ПланированиеСоревнований</Subsystem><Subsystem>УчастникиИСудейство</Subsystem><Subsystem>РезультатыИОтчеты</Subsystem><Catalog>ВидыСпорта</Catalog><Catalog>Дисциплины</Catalog><Catalog>СпортивныеОрганизации</Catalog><Catalog>Спортсмены</Catalog><Catalog>Команды</Catalog><Catalog>Тренеры</Catalog><Catalog>Судьи</Catalog><Catalog>ВозрастныеКатегории</Catalog><Catalog>СпортивныеРазряды</Catalog><Catalog>СпортивныеОбъекты</Catalog><Catalog>Площадки</Catalog><Catalog>Сезоны</Catalog><Catalog>ТипыСоревнований</Catalog><Catalog>Награды</Catalog><Catalog>КатегорииСудей</Catalog><Catalog>ПричиныДисквалификации</Catalog><Catalog>Соревнования</Catalog><Document>СозданиеСоревнования</Document><Document>ЗаявкаНаУчастие</Document><Document>ДопускУчастника</Document><Document>ФормированиеРасписания</Document><Document>НазначениеСудей</Document><Document>РегистрацияРезультата</Document><Document>КорректировкаРезультата</Document><Document>ДисквалификацияУчастника</Document><Document>РезервированиеПлощадки</Document><Document>ЗакрытиеСоревнования</Document><Document>НаграждениеУчастников</Document><AccumulationRegister>УчастникиСоревнований</AccumulationRegister><AccumulationRegister>РезультатыСоревнований</AccumulationRegister><AccumulationRegister>КомандныйЗачет</AccumulationRegister><AccumulationRegister>ЗанятостьПлощадок</AccumulationRegister><InformationRegister>РасписаниеЭтапов</InformationRegister><InformationRegister>НазначенияСудей</InformationRegister><Report>КалендарьСоревнований</Report><Report>ЗаявкиИДопуск</Report><Report>РасписаниеИСудьи</Report><Report>ЛичныеРезультаты</Report><Report>КомандныйЗачет</Report><Enum>СтатусыСоревнований</Enum><Enum>СтатусыЗаявок</Enum><Enum>ТипыЗачета</Enum><Enum>СпособыПодсчета</Enum><DataProcessor>СформироватьТурнирнуюСетку</DataProcessor><CommonModule>СпортивныеФункции</CommonModule></ChildObjects>
+		<ChildObjects>
+			<Language>Русский</Language>
+			<Subsystem>СправочникиСпорта</Subsystem>
+			<Subsystem>ПланированиеСоревнований</Subsystem>
+			<Subsystem>УчастникиИСудейство</Subsystem>
+			<Subsystem>РезультатыИОтчеты</Subsystem>
+			<CommonModule>СпортивныеФункции</CommonModule>
+			<Constant>ШагНачисленияБаллов</Constant>
+			<Constant>НаименованиеСоревнований</Constant>
+			<Catalog>ВидыСпорта</Catalog>
+			<Catalog>Дисциплины</Catalog>
+			<Catalog>СпортивныеОрганизации</Catalog>
+			<Catalog>Спортсмены</Catalog>
+			<Catalog>Команды</Catalog>
+			<Catalog>Тренеры</Catalog>
+			<Catalog>Судьи</Catalog>
+			<Catalog>ВозрастныеКатегории</Catalog>
+			<Catalog>СпортивныеРазряды</Catalog>
+			<Catalog>СпортивныеОбъекты</Catalog>
+			<Catalog>Площадки</Catalog>
+			<Catalog>Сезоны</Catalog>
+			<Catalog>ТипыСоревнований</Catalog>
+			<Catalog>Награды</Catalog>
+			<Catalog>КатегорииСудей</Catalog>
+			<Catalog>ПричиныДисквалификации</Catalog>
+			<Catalog>Соревнования</Catalog>
+			<Document>СозданиеСоревнования</Document>
+			<Document>ЗаявкаНаУчастие</Document>
+			<Document>ДопускУчастника</Document>
+			<Document>ФормированиеРасписания</Document>
+			<Document>НазначениеСудей</Document>
+			<Document>РегистрацияРезультата</Document>
+			<Document>КорректировкаРезультата</Document>
+			<Document>ДисквалификацияУчастника</Document>
+			<Document>РезервированиеПлощадки</Document>
+			<Document>ЗакрытиеСоревнования</Document>
+			<Document>НаграждениеУчастников</Document>
+			<Enum>СтатусыСоревнований</Enum>
+			<Enum>СтатусыЗаявок</Enum>
+			<Enum>ТипыЗачета</Enum>
+			<Enum>СпособыПодсчета</Enum>
+			<Report>КалендарьСоревнований</Report>
+			<Report>ЗаявкиИДопуск</Report>
+			<Report>РасписаниеИСудьи</Report>
+			<Report>ЛичныеРезультаты</Report>
+			<Report>КомандныйЗачет</Report>
+			<DataProcessor>СформироватьТурнирнуюСетку</DataProcessor>
+			<InformationRegister>РасписаниеЭтапов</InformationRegister>
+			<InformationRegister>НазначенияСудей</InformationRegister>
+			<AccumulationRegister>УчастникиСоревнований</AccumulationRegister>
+			<AccumulationRegister>РезультатыСоревнований</AccumulationRegister>
+			<AccumulationRegister>КомандныйЗачет</AccumulationRegister>
+			<AccumulationRegister>ЗанятостьПлощадок</AccumulationRegister>
+		</ChildObjects>
 	</Configuration>
 </MetaDataObject>

@@ -1,2 +1,40 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
-<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20"><Report uuid="3dc50cb6-b11f-5fc2-a217-d4bf59ae0e6f"><InternalInfo><xr:GeneratedType name="ReportObject.ЗаявкиИДопуск" category="Object"><xr:TypeId>61b54d27-197b-5fa2-9809-213f82a64a62</xr:TypeId><xr:ValueId>538e0b6c-5d80-5c10-816e-f6a45be376af</xr:ValueId></xr:GeneratedType><xr:GeneratedType name="ReportManager.ЗаявкиИДопуск" category="Manager"><xr:TypeId>84f805db-722a-52ff-a6a4-028995fdfd10</xr:TypeId><xr:ValueId>1016ee32-868a-5229-893b-dc20cebf6b5a</xr:ValueId></xr:GeneratedType></InternalInfo><Properties><Name>ЗаявкиИДопуск</Name><Synonym><v8:item><v8:lang>ru</v8:lang><v8:content>Заявки и допуск участников</v8:content></v8:item></Synonym><Comment/><DefaultForm/><MainDataCompositionSchema>Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных</MainDataCompositionSchema><IncludeHelpInContents>false</IncludeHelpInContents></Properties><ChildObjects><Template>ОсновнаяСхемаКомпоновкиДанных</Template></ChildObjects></Report></MetaDataObject>
+<MetaDataObject xmlns="http://v8.1c.ru/8.3/MDClasses" xmlns:app="http://v8.1c.ru/8.2/managed-application/core" xmlns:cfg="http://v8.1c.ru/8.1/data/enterprise/current-config" xmlns:cmi="http://v8.1c.ru/8.2/managed-application/cmi" xmlns:ent="http://v8.1c.ru/8.1/data/enterprise" xmlns:lf="http://v8.1c.ru/8.2/managed-application/logform" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xpr="http://v8.1c.ru/8.3/xcf/predef" xmlns:xr="http://v8.1c.ru/8.3/xcf/readable" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
+	<Report uuid="3dc50cb6-b11f-5fc2-a217-d4bf59ae0e6f">
+		<InternalInfo>
+			<xr:GeneratedType name="ReportObject.ЗаявкиИДопуск" category="Object">
+				<xr:TypeId>61b54d27-197b-5fa2-9809-213f82a64a62</xr:TypeId>
+				<xr:ValueId>538e0b6c-5d80-5c10-816e-f6a45be376af</xr:ValueId>
+			</xr:GeneratedType>
+			<xr:GeneratedType name="ReportManager.ЗаявкиИДопуск" category="Manager">
+				<xr:TypeId>84f805db-722a-52ff-a6a4-028995fdfd10</xr:TypeId>
+				<xr:ValueId>1016ee32-868a-5229-893b-dc20cebf6b5a</xr:ValueId>
+			</xr:GeneratedType>
+		</InternalInfo>
+		<Properties>
+			<Name>ЗаявкиИДопуск</Name>
+			<Synonym>
+				<v8:item>
+					<v8:lang>ru</v8:lang>
+					<v8:content>Заявки и допуск участников</v8:content>
+				</v8:item>
+			</Synonym>
+			<Comment/>
+			<UseStandardCommands>true</UseStandardCommands>
+			<DefaultForm/>
+			<AuxiliaryForm/>
+			<MainDataCompositionSchema>Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных</MainDataCompositionSchema>
+			<DefaultSettingsForm/>
+			<AuxiliarySettingsForm/>
+			<DefaultVariantForm/>
+			<VariantsStorage/>
+			<SettingsStorage/>
+			<IncludeHelpInContents>false</IncludeHelpInContents>
+			<ExtendedPresentation/>
+			<Explanation/>
+		</Properties>
+		<ChildObjects>
+			<Template>ОсновнаяСхемаКомпоновкиДанных</Template>
+		</ChildObjects>
+	</Report>
+</MetaDataObject>

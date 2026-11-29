@@ -1,13 +1,11 @@
-<?xml version='1.0' encoding='utf-8'?>
-<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xs="http://www.w3.org/2001/XMLSchema">
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<DataCompositionSchema xmlns="http://v8.1c.ru/8.1/data-composition-system/schema" xmlns:dcscom="http://v8.1c.ru/8.1/data-composition-system/common" xmlns:dcscor="http://v8.1c.ru/8.1/data-composition-system/core" xmlns:dcsset="http://v8.1c.ru/8.1/data-composition-system/settings" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 	<dataSource>
 		<name>ИсточникДанных1</name>
 		<dataSourceType>Local</dataSourceType>
 	</dataSource>
 	<dataSet xsi:type="DataSetQuery">
 		<name>ЛичныеРезультаты</name>
-		<dataSource>ИсточникДанных1</dataSource>
-		<query>ВЫБРАТЬ Соревнование, Дисциплина, Спортсмен, Результат, Место, Баллы ИЗ РегистрНакопления.РезультатыСоревнований.Обороты(, , , ) КАК Результаты</query>
 		<field xsi:type="DataSetFieldField">
 			<dataPath>Соревнование</dataPath>
 			<field>Соревнование</field>
@@ -21,6 +19,10 @@
 			<field>Спортсмен</field>
 		</field>
 		<field xsi:type="DataSetFieldField">
+			<dataPath>Организация</dataPath>
+			<field>Организация</field>
+		</field>
+		<field xsi:type="DataSetFieldField">
 			<dataPath>Результат</dataPath>
 			<field>Результат</field>
 		</field>
@@ -32,43 +34,62 @@
 			<dataPath>Баллы</dataPath>
 			<field>Баллы</field>
 		</field>
+		<dataSource>ИсточникДанных1</dataSource>
+		<query>ВЫБРАТЬ Соревнования.Наименование КАК Соревнование,
+ Дисциплины.Наименование КАК Дисциплина,
+ Спортсмены.Наименование КАК Спортсмен,
+ Организации.Наименование КАК Организация,
+ Результаты.Результат КАК Результат,
+ Результаты.Место КАК Место,
+ Результаты.Баллы КАК Баллы
+ИЗ РегистрНакопления.РезультатыСоревнований КАК Результаты
+ ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Соревнования КАК Соревнования
+ ПО Результаты.Соревнование = Соревнования.Ссылка
+ ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Дисциплины КАК Дисциплины
+ ПО Результаты.Дисциплина = Дисциплины.Ссылка
+ ЛЕВОЕ СОЕДИНЕНИЕ Справочник.Спортсмены КАК Спортсмены
+ ПО Результаты.Спортсмен = Спортсмены.Ссылка
+ ЛЕВОЕ СОЕДИНЕНИЕ Справочник.СпортивныеОрганизации КАК Организации
+ ПО Спортсмены.Организация = Организации.Ссылка</query>
 	</dataSet>
 	<settingsVariant>
 		<dcsset:name>Основной</dcsset:name>
 		<dcsset:presentation xsi:type="xs:string">Личные результаты</dcsset:presentation>
-		<dcsset:settings />
-	</settingsVariant>
-	<settingsVariant>
-		<dcsset:name>Основной</dcsset:name>
-		<dcsset:presentation xsi:type="xs:string">Личные результаты</dcsset:presentation>
-		<dcsset:settings>
+		<dcsset:settings xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:sys="http://v8.1c.ru/8.1/data/ui/fonts/system" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows">
 			<dcsset:selection>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Кабинет</dcsset:field>
+					<dcsset:field>Соревнование</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Ответственный</dcsset:field>
+					<dcsset:field>Дисциплина</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Компьютер</dcsset:field>
+					<dcsset:field>Спортсмен</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>ИнвентарныйНомер</dcsset:field>
+					<dcsset:field>Организация</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>СерийныйНомер</dcsset:field>
+					<dcsset:field>Результат</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Количество</dcsset:field>
+					<dcsset:field>Место</dcsset:field>
 				</dcsset:item>
 				<dcsset:item xsi:type="dcsset:SelectedItemField">
-					<dcsset:field>Стоимость</dcsset:field>
+					<dcsset:field>Баллы</dcsset:field>
 				</dcsset:item>
 			</dcsset:selection>
 			<dcsset:item xsi:type="dcsset:StructureItemGroup">
 				<dcsset:groupItems>
 					<dcsset:item xsi:type="dcsset:GroupItemField">
-						<dcsset:field>Кабинет</dcsset:field>
+						<dcsset:field>Соревнование</dcsset:field>
+						<dcsset:groupType>Items</dcsset:groupType>
+						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
+						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
+						<dcsset:periodAdditionEnd xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionEnd>
+					</dcsset:item>
+					<dcsset:item xsi:type="dcsset:GroupItemField">
+						<dcsset:field>Дисциплина</dcsset:field>
 						<dcsset:groupType>Items</dcsset:groupType>
 						<dcsset:periodAdditionType>None</dcsset:periodAdditionType>
 						<dcsset:periodAdditionBegin xsi:type="xs:dateTime">0001-01-01T00:00:00</dcsset:periodAdditionBegin>
@@ -76,11 +97,11 @@
 					</dcsset:item>
 				</dcsset:groupItems>
 				<dcsset:selection>
-					<dcsset:item xsi:type="dcsset:SelectedItemAuto" />
+					<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 				</dcsset:selection>
 				<dcsset:item xsi:type="dcsset:StructureItemGroup">
 					<dcsset:selection>
-						<dcsset:item xsi:type="dcsset:SelectedItemAuto" />
+						<dcsset:item xsi:type="dcsset:SelectedItemAuto"/>
 					</dcsset:selection>
 				</dcsset:item>
 			</dcsset:item>
