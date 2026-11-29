@@ -254,6 +254,9 @@
 			<Subsystem>ПланированиеСоревнований</Subsystem>
 			<Subsystem>УчастникиИСудейство</Subsystem>
 			<Subsystem>РезультатыИОтчеты</Subsystem>
+			<Role>АдминистраторСоревнований</Role>
+			<Role>ОрганизаторСоревнований</Role>
+			<Role>СудьяСоревнований</Role>
 			<CommonModule>СпортивныеФункции</CommonModule>
 			<Constant>ШагНачисленияБаллов</Constant>
 			<Constant>НаименованиеСоревнований</Constant>
@@ -301,6 +304,10 @@
 			<AccumulationRegister>РезультатыСоревнований</AccumulationRegister>
 			<AccumulationRegister>КомандныйЗачет</AccumulationRegister>
 			<AccumulationRegister>ЗанятостьПлощадок</AccumulationRegister>
+			<BusinessProcess>ПодготовкаСоревнования</BusinessProcess>
+			<BusinessProcess>ПроведениеСоревнования</BusinessProcess>
+			<Task>ЗадачаПодготовкиСоревнования</Task>
+			<Task>ЗадачаСудейства</Task>
 		</ChildObjects>
 	</Configuration>
 </MetaDataObject>
