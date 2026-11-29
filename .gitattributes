@@ -1,0 +1,5 @@
+* text=auto
+*.xml text eol=lf
+*.bsl text eol=lf
+*.dt binary
+*.cf binary
