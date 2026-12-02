@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <GraphicalSchema xmlns="http://v8.1c.ru/8.3/xcf/scheme" xmlns:sch="http://v8.1c.ru/8.2/data/graphscheme" xmlns:style="http://v8.1c.ru/8.1/data/ui/style" xmlns:v8="http://v8.1c.ru/8.1/data/core" xmlns:v8ui="http://v8.1c.ru/8.1/data/ui" xmlns:web="http://v8.1c.ru/8.1/data/ui/colors/web" xmlns:win="http://v8.1c.ru/8.1/data/ui/colors/windows" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" version="2.20">
 	<BackColor>style:FieldBackColor</BackColor>
 	<GridEnabled>true</GridEnabled>
@@ -184,7 +184,9 @@
 				<VerticalAlign>Center</VerticalAlign>
 				<PictureLocation>Left</PictureLocation>
 				<PivotPoints>
-					<Point x="225" y="65"/><Point x="225" y="110"/></PivotPoints>
+					<Point x="225" y="65"/>
+					<Point x="225" y="110"/>
+				</PivotPoints>
 				<Connect>
 					<From>
 						<Item>Старт</Item>
@@ -222,7 +224,9 @@
 				<VerticalAlign>Center</VerticalAlign>
 				<PictureLocation>Left</PictureLocation>
 				<PivotPoints>
-					<Point x="225" y="150"/><Point x="225" y="195"/></PivotPoints>
+					<Point x="225" y="150"/>
+					<Point x="225" y="195"/>
+				</PivotPoints>
 				<Connect>
 					<From>
 						<Item>ПроверитьЗаявки</Item>
@@ -260,7 +264,9 @@
 				<VerticalAlign>Center</VerticalAlign>
 				<PictureLocation>Left</PictureLocation>
 				<PivotPoints>
-					<Point x="225" y="235"/><Point x="225" y="280"/></PivotPoints>
+					<Point x="225" y="235"/>
+					<Point x="225" y="280"/>
+				</PivotPoints>
 				<Connect>
 					<From>
 						<Item>УтвердитьРасписание</Item>
@@ -280,5 +286,5 @@
 				<EndArrow>Filled</EndArrow>
 			</Properties>
 		</ConnectionLine>
-		</Items>
+	</Items>
 </GraphicalSchema>

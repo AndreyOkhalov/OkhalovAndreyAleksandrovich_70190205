@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.20">
 	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
@@ -22,6 +22,10 @@
 			<value>true</value>
 		</right>
 		<right>
+			<name>UndoPosting</name>
+			<value>true</value>
+		</right>
+		<right>
 			<name>View</name>
 			<value>true</value>
 		</right>
@@ -37,7 +41,11 @@
 			<name>InteractivePosting</name>
 			<value>true</value>
 		</right>
-	<right><name>UndoPosting</name><value>true</value></right><right><name>InteractiveUndoPosting</name><value>true</value></right></object>
+		<right>
+			<name>InteractiveUndoPosting</name>
+			<value>true</value>
+		</right>
+	</object>
 	<object>
 		<name>Catalog.Спортсмены</name>
 		<right>
@@ -279,6 +287,17 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.КомандныйЗачет</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.ДопускУчастника</name>
 		<right>
 			<name>Read</name>
@@ -310,6 +329,13 @@
 		</right>
 		<right>
 			<name>InteractivePosting</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.СправочникиСпорта</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -372,6 +398,17 @@
 		</right>
 		<right>
 			<name>InteractiveStart</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Task.ЗадачаСудейства</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -479,6 +516,17 @@
 		</right>
 	</object>
 	<object>
+		<name>AccumulationRegister.УчастникиСоревнований</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.Тренеры</name>
 		<right>
 			<name>Read</name>
@@ -502,6 +550,13 @@
 		</right>
 		<right>
 			<name>Edit</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.РезультатыИОтчеты</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -575,6 +630,13 @@
 		</right>
 		<right>
 			<name>Edit</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.УчастникиИСудейство</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -687,6 +749,24 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.ПланированиеСоревнований</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>AccumulationRegister.РезультатыСоревнований</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.СпортивныеОрганизации</name>
 		<right>
 			<name>Read</name>
@@ -748,6 +828,29 @@
 		</right>
 		<right>
 			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Configuration.ОхаловАндрейАлександрович_70190205</name>
+		<right>
+			<name>ThinClient</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ThickClient</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>MainWindowModeNormal</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>SaveUserData</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Output</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -852,6 +955,21 @@
 		</right>
 	</object>
 	<object>
+		<name>InformationRegister.НазначенияСудей</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.НазначениеСудей</name>
 		<right>
 			<name>Read</name>
@@ -870,6 +988,10 @@
 			<value>true</value>
 		</right>
 		<right>
+			<name>UndoPosting</name>
+			<value>true</value>
+		</right>
+		<right>
 			<name>View</name>
 			<value>true</value>
 		</right>
@@ -885,7 +1007,26 @@
 			<name>InteractivePosting</name>
 			<value>true</value>
 		</right>
-	<right><name>UndoPosting</name><value>true</value></right><right><name>InteractiveUndoPosting</name><value>true</value></right></object>
+		<right>
+			<name>InteractiveUndoPosting</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>InformationRegister.РасписаниеЭтапов</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Update</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
 	<object>
 		<name>Catalog.Дисциплины</name>
 		<right>
@@ -913,4 +1054,15 @@
 			<value>true</value>
 		</right>
 	</object>
-<object><name>InformationRegister.РасписаниеЭтапов</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>Update</name><value>true</value></right></object><object><name>InformationRegister.НазначенияСудей</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right><right><name>Update</name><value>true</value></right></object><object><name>Task.ЗадачаСудейства</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right></object><object><name>Configuration.Студент_1</name><right><name>ThinClient</name><value>true</value></right><right><name>ThickClient</name><value>true</value></right><right><name>SaveUserData</name><value>true</value></right><right><name>MainWindowModeNormal</name><value>true</value></right><right><name>Output</name><value>true</value></right></object><object><name>AccumulationRegister.УчастникиСоревнований</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right></object><object><name>AccumulationRegister.РезультатыСоревнований</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right></object><object><name>AccumulationRegister.КомандныйЗачет</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right></object><object><name>AccumulationRegister.ЗанятостьПлощадок</name><right><name>Read</name><value>true</value></right><right><name>View</name><value>true</value></right></object><object><name>Subsystem.ПланированиеСоревнований</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.РезультатыИОтчеты</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.СправочникиСпорта</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.УчастникиИСудейство</name><right><name>View</name><value>true</value></right></object></Rights>
+	<object>
+		<name>AccumulationRegister.ЗанятостьПлощадок</name>
+		<right>
+			<name>Read</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+</Rights>

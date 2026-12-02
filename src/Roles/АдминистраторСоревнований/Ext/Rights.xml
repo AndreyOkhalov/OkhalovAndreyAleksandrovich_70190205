@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+﻿<?xml version="1.0" encoding="UTF-8"?>
 <Rights xmlns="http://v8.1c.ru/8.2/roles" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:type="Rights" version="2.20">
 	<setForNewObjects>false</setForNewObjects>
 	<setForAttributesByDefault>true</setForAttributesByDefault>
@@ -477,6 +477,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.СправочникиСпорта</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Catalog.СпортивныеРазряды</name>
 		<right>
 			<name>Read</name>
@@ -858,6 +865,13 @@
 		</right>
 	</object>
 	<object>
+		<name>Subsystem.РезультатыИОтчеты</name>
+		<right>
+			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
 		<name>Document.РезервированиеПлощадки</name>
 		<right>
 			<name>Read</name>
@@ -959,6 +973,13 @@
 		</right>
 		<right>
 			<name>InteractiveClearDeletionMark</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.УчастникиИСудейство</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -1115,6 +1136,13 @@
 		</right>
 		<right>
 			<name>InteractiveUndoPosting</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Subsystem.ПланированиеСоревнований</name>
+		<right>
+			<name>View</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -1278,6 +1306,45 @@
 		</right>
 		<right>
 			<name>View</name>
+			<value>true</value>
+		</right>
+	</object>
+	<object>
+		<name>Configuration.ОхаловАндрейАлександрович_70190205</name>
+		<right>
+			<name>Administration</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>DataAdministration</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>UpdateDataBaseConfiguration</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ExclusiveMode</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ThinClient</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>ThickClient</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>MainWindowModeNormal</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>SaveUserData</name>
+			<value>true</value>
+		</right>
+		<right>
+			<name>Output</name>
 			<value>true</value>
 		</right>
 	</object>
@@ -1607,4 +1674,4 @@
 			<value>true</value>
 		</right>
 	</object>
-<object><name>Configuration.Студент_1</name><right><name>ThinClient</name><value>true</value></right><right><name>ThickClient</name><value>true</value></right><right><name>SaveUserData</name><value>true</value></right><right><name>Administration</name><value>true</value></right><right><name>DataAdministration</name><value>true</value></right><right><name>ExclusiveMode</name><value>true</value></right><right><name>MainWindowModeNormal</name><value>true</value></right><right><name>Output</name><value>true</value></right><right><name>UpdateDataBaseConfiguration</name><value>true</value></right></object><object><name>Subsystem.ПланированиеСоревнований</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.РезультатыИОтчеты</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.СправочникиСпорта</name><right><name>View</name><value>true</value></right></object><object><name>Subsystem.УчастникиИСудейство</name><right><name>View</name><value>true</value></right></object></Rights>
+</Rights>

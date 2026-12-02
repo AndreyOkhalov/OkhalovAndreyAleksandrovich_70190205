@@ -1,20 +1,20 @@
 ﻿<?xml version="1.0" encoding="UTF-8"?>
 <ConfigDumpInfo xmlns="http://v8.1c.ru/8.3/xcf/dumpinfo" xmlns:xen="http://v8.1c.ru/8.3/xcf/enums" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" format="Hierarchical" version="2.20">
 	<ConfigVersions>
-		<Metadata name="AccumulationRegister.ЗанятостьПлощадок" id="fe349754-9189-580c-8f00-2ed94e30baed" configVersion="292801de11047a4b839314fef2e53f1700000000">
+		<Metadata name="AccumulationRegister.ЗанятостьПлощадок" id="fe349754-9189-580c-8f00-2ed94e30baed" configVersion="b2fa60a42fcea040b8c11a6fdda4640800000000">
 			<Metadata name="AccumulationRegister.ЗанятостьПлощадок.Dimension.Площадка" id="6de151da-a576-5b87-a01a-e8cfef45fbb2"/>
 			<Metadata name="AccumulationRegister.ЗанятостьПлощадок.Dimension.Дисциплина" id="92146793-c4b2-5e0c-8003-08a395b43102"/>
 			<Metadata name="AccumulationRegister.ЗанятостьПлощадок.Dimension.Соревнование" id="e01d7b45-3041-504e-b26c-86333d15bc71"/>
 			<Metadata name="AccumulationRegister.ЗанятостьПлощадок.Resource.КоличествоСлотов" id="e5c8509a-917f-5db8-85e8-8e47a1802d17"/>
 		</Metadata>
-		<Metadata name="AccumulationRegister.КомандныйЗачет" id="184b3ae5-0dd8-50c8-9eb8-fb69eee9ec2b" configVersion="f28f3c2baf6b8542a03f73a72fa602c900000000">
+		<Metadata name="AccumulationRegister.КомандныйЗачет" id="184b3ae5-0dd8-50c8-9eb8-fb69eee9ec2b" configVersion="1163de4f7f28734f8e2bce0de048987d00000000">
 			<Metadata name="AccumulationRegister.КомандныйЗачет.Dimension.Команда" id="0c668b20-288f-593d-a335-154dc2e254b0"/>
 			<Metadata name="AccumulationRegister.КомандныйЗачет.Dimension.Соревнование" id="74b19934-5c5c-5b21-a6ba-4ad39f85188d"/>
 			<Metadata name="AccumulationRegister.КомандныйЗачет.Resource.Баллы" id="d0b5dc24-e3ad-5364-aa2c-08f26de36dd2"/>
 			<Metadata name="AccumulationRegister.КомандныйЗачет.Dimension.Организация" id="e7f4e5fa-89fa-5617-b440-3bde442d3489"/>
 			<Metadata name="AccumulationRegister.КомандныйЗачет.Resource.Медали" id="f1817002-92e0-5c1c-a6d7-fac44edd3231"/>
 		</Metadata>
-		<Metadata name="AccumulationRegister.РезультатыСоревнований" id="a58f6e30-bebb-5033-93b1-3484501c069c" configVersion="bc5118e50459dd448c776e2569aae71f00000000">
+		<Metadata name="AccumulationRegister.РезультатыСоревнований" id="a58f6e30-bebb-5033-93b1-3484501c069c" configVersion="714eb392b384f34aa2f4e689bc6085bd00000000">
 			<Metadata name="AccumulationRegister.РезультатыСоревнований.Resource.Результат" id="0ca79cc3-5e10-5dbf-a2aa-1f0f41398e11"/>
 			<Metadata name="AccumulationRegister.РезультатыСоревнований.Dimension.Команда" id="19a9e831-8737-53d7-9da8-d2eeceddaaf2"/>
 			<Metadata name="AccumulationRegister.РезультатыСоревнований.Resource.Место" id="21f02bf2-db9f-56dc-8b57-f74b801f133c"/>
@@ -23,65 +23,71 @@
 			<Metadata name="AccumulationRegister.РезультатыСоревнований.Dimension.Соревнование" id="9a55e0a7-a5dc-53b6-bcc9-589ecf13a689"/>
 			<Metadata name="AccumulationRegister.РезультатыСоревнований.Dimension.Спортсмен" id="ccf9b5cb-f685-5f7f-bec4-7255e875a794"/>
 		</Metadata>
-		<Metadata name="AccumulationRegister.УчастникиСоревнований" id="4152e468-e8c2-5789-967a-e3fc2960dcb3" configVersion="4097dcf447e12447bf4c612dfdc7f3c600000000">
+		<Metadata name="AccumulationRegister.УчастникиСоревнований" id="4152e468-e8c2-5789-967a-e3fc2960dcb3" configVersion="78a5863fa3431a4b9fee26e90d2f62f500000000">
 			<Metadata name="AccumulationRegister.УчастникиСоревнований.Dimension.Дисциплина" id="676ba444-130c-5a0e-a665-e21effa7e0d9"/>
 			<Metadata name="AccumulationRegister.УчастникиСоревнований.Dimension.Спортсмен" id="7b6b12ee-55db-5e83-aebc-47e020051d5f"/>
 			<Metadata name="AccumulationRegister.УчастникиСоревнований.Resource.Количество" id="cd99f5b9-731b-5096-9176-1a25a0bd411c"/>
 			<Metadata name="AccumulationRegister.УчастникиСоревнований.Dimension.Команда" id="e297f952-9601-5a61-8f72-ccd948d0a1c3"/>
 			<Metadata name="AccumulationRegister.УчастникиСоревнований.Dimension.Соревнование" id="f39730a4-cb4c-5562-8e29-9dd1f13267b7"/>
 		</Metadata>
-		<Metadata name="BusinessProcess.ПодготовкаСоревнования" id="0d8e2c5f-8eb7-5889-85de-7de4e8e85fb4" configVersion="a81beadbd9c4eb4c8d111f3a21bab61900000000"/>
-		<Metadata name="BusinessProcess.ПроведениеСоревнования" id="230f196b-e2d2-54f5-863f-4e636ff5750f" configVersion="6db7c0c9924c0d43a4d4723b17e7a47800000000"/>
-		<Metadata name="Catalog.ВидыСпорта" id="14e45be3-2ffa-5951-aa17-e5b994e5bc66" configVersion="354e0b7016e4aa4db3d922cc0c65756b00000000">
+		<Metadata name="BusinessProcess.ПодготовкаСоревнования" id="0d8e2c5f-8eb7-5889-85de-7de4e8e85fb4" configVersion="16922e10332f1b47bcc24801045bd6a600000000">
+			<Metadata name="BusinessProcess.ПодготовкаСоревнования.Attribute.Соревнование" id="04274a1e-bd6d-57db-bde3-60bc50d4e157"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ПодготовкаСоревнования.Flowchart" id="0d8e2c5f-8eb7-5889-85de-7de4e8e85fb4.7" configVersion="2409ca7d584f494ba6f057b9c487645100000000"/>
+		<Metadata name="BusinessProcess.ПроведениеСоревнования" id="230f196b-e2d2-54f5-863f-4e636ff5750f" configVersion="75d5e923b750ca429bf377b451e33e8100000000">
+			<Metadata name="BusinessProcess.ПроведениеСоревнования.Attribute.Соревнование" id="da366572-3fa1-5a76-a10f-b9d21125a287"/>
+		</Metadata>
+		<Metadata name="BusinessProcess.ПроведениеСоревнования.Flowchart" id="230f196b-e2d2-54f5-863f-4e636ff5750f.7" configVersion="61b7f01ddb3cd7448c341265711bb30800000000"/>
+		<Metadata name="Catalog.ВидыСпорта" id="14e45be3-2ffa-5951-aa17-e5b994e5bc66" configVersion="f08ec46c1936914bbde2361b30314efb00000000">
 			<Metadata name="Catalog.ВидыСпорта.Attribute.Описание" id="6c10b442-b699-573f-9fd9-812b9a57fb8d"/>
 			<Metadata name="Catalog.ВидыСпорта.Attribute.КомандныйВид" id="d5533836-7b45-5370-9370-3025bd65ae4d"/>
 			<Metadata name="Catalog.ВидыСпорта.Attribute.КраткоеНаименование" id="fb335845-6079-5e0a-88df-8a51f985c8d2"/>
 		</Metadata>
-		<Metadata name="Catalog.ВозрастныеКатегории" id="7515126f-eaab-5341-92ae-943dcdd2a996" configVersion="ac563fc5260f404b9e7298ec720b1d7f00000000">
+		<Metadata name="Catalog.ВозрастныеКатегории" id="7515126f-eaab-5341-92ae-943dcdd2a996" configVersion="2726e6f23bd30a49b699c7b6d14e2bf800000000">
 			<Metadata name="Catalog.ВозрастныеКатегории.Attribute.ВозрастОт" id="496f0bf1-cc8e-50b7-b76b-435acd01ba62"/>
 			<Metadata name="Catalog.ВозрастныеКатегории.Attribute.Описание" id="4986ac5e-eb93-5e04-bb81-43cba8cc79d7"/>
 			<Metadata name="Catalog.ВозрастныеКатегории.Attribute.ВозрастДо" id="e09610d6-04ed-5830-a6de-f5ccef4a545e"/>
 		</Metadata>
-		<Metadata name="Catalog.Дисциплины" id="f5399fa6-cdae-5809-9917-ec0c611ddb7f" configVersion="421b10000aab824e898a9287f7c90a9200000000">
+		<Metadata name="Catalog.Дисциплины" id="f5399fa6-cdae-5809-9917-ec0c611ddb7f" configVersion="fe122537c982fa459a40dd5d70ca4c6900000000">
 			<Metadata name="Catalog.Дисциплины.Attribute.Описание" id="3f5c94b5-dbd2-58bd-8921-9a5c09fc5a55"/>
 			<Metadata name="Catalog.Дисциплины.Attribute.ВидСпорта" id="c0b78bc8-5174-59ec-8216-9e16179843ef"/>
 			<Metadata name="Catalog.Дисциплины.Attribute.КодДисциплины" id="e6dfb2f5-838f-5579-8d7e-c14bae4106d8"/>
 		</Metadata>
-		<Metadata name="Catalog.КатегорииСудей" id="97d90bec-e959-54e6-8131-0c83c32a7492" configVersion="adf5c6aed6f66340ab145b3708bf809800000000">
+		<Metadata name="Catalog.КатегорииСудей" id="97d90bec-e959-54e6-8131-0c83c32a7492" configVersion="fbe431aa2a4ad540b411928037b0311b00000000">
 			<Metadata name="Catalog.КатегорииСудей.Attribute.Федерация" id="146a1e7a-89fd-53b6-80d1-bbbddbc9530c"/>
 			<Metadata name="Catalog.КатегорииСудей.Attribute.Уровень" id="a34cf6f5-1b03-5a3e-8027-1c7acb40bbfb"/>
 			<Metadata name="Catalog.КатегорииСудей.Attribute.Описание" id="e13bb33d-a3c6-54bc-97d8-891ce4b0f552"/>
 		</Metadata>
-		<Metadata name="Catalog.Команды" id="26d8a229-c846-5251-b5bf-75fca952a3ee" configVersion="fe874b4002a7eb498b12bdac528791ca00000000">
+		<Metadata name="Catalog.Команды" id="26d8a229-c846-5251-b5bf-75fca952a3ee" configVersion="b513d64f6d26114eb321a7ce962bfb9800000000">
 			<Metadata name="Catalog.Команды.Attribute.ВидСпорта" id="569d14f9-53f0-5ba4-8bdf-199ed75a0764"/>
 			<Metadata name="Catalog.Команды.Attribute.ГодСоздания" id="5b4ce6c2-7819-55b0-bfb2-ded462fbf24c"/>
 			<Metadata name="Catalog.Команды.Attribute.Тренер" id="60ee7478-4f6b-5f47-a130-dcc68585f8ce"/>
 			<Metadata name="Catalog.Команды.Attribute.Организация" id="cd95b5cc-9a97-5812-b318-a08a91947884"/>
 			<Metadata name="Catalog.Команды.Attribute.ВозрастнаяКатегория" id="fe63bb90-58e5-511d-bfaf-41c85bf2b4ca"/>
 		</Metadata>
-		<Metadata name="Catalog.Награды" id="10db2cd5-e84c-563a-a7a2-c1f30a36f465" configVersion="4ca6ecc4a0537d419a9a76f5a054d96700000000">
+		<Metadata name="Catalog.Награды" id="10db2cd5-e84c-563a-a7a2-c1f30a36f465" configVersion="159d50b9047c2044877c148c7eb6147400000000">
 			<Metadata name="Catalog.Награды.Attribute.ТипНаграды" id="06d3b897-3165-598d-85cd-4cef41b8d0b0"/>
 			<Metadata name="Catalog.Награды.Attribute.НаименованиеНаграды" id="40551e7e-1c7d-50a5-a850-a1de11481041"/>
 			<Metadata name="Catalog.Награды.Attribute.Баллы" id="e62cdd19-a663-55c6-ab2f-4f20f4bd4c2c"/>
 			<Metadata name="Catalog.Награды.Attribute.Место" id="fd0bc2b7-b89e-59f3-86c5-44275d10ddb7"/>
 		</Metadata>
-		<Metadata name="Catalog.Площадки" id="dddfb378-7d79-5f58-8111-e16d2cb10e27" configVersion="9bd49f33ca346b45bbd784c5e21bec6b00000000">
+		<Metadata name="Catalog.Площадки" id="dddfb378-7d79-5f58-8111-e16d2cb10e27" configVersion="0d3f9e5c943a324f96b301f3897052f800000000">
 			<Metadata name="Catalog.Площадки.Attribute.Вместимость" id="4eb08846-b407-5db8-978b-470942b232ed"/>
 			<Metadata name="Catalog.Площадки.Attribute.СпортивныйОбъект" id="93369bf8-300f-5620-8015-3cf5de9aa1fa"/>
 			<Metadata name="Catalog.Площадки.Attribute.Доступна" id="da9613a2-85a2-54bc-9c2d-dc4a3dc899b6"/>
 			<Metadata name="Catalog.Площадки.Attribute.Покрытие" id="daba507f-8a39-5b4f-8a05-068438c05737"/>
 		</Metadata>
-		<Metadata name="Catalog.ПричиныДисквалификации" id="2dff5baf-e080-5610-ad12-ff139cad4b3d" configVersion="2efa02f586d38549be9aa27809565bf000000000">
+		<Metadata name="Catalog.ПричиныДисквалификации" id="2dff5baf-e080-5610-ad12-ff139cad4b3d" configVersion="c355c55a0e321b48b80b1b9bff9d02ac00000000">
 			<Metadata name="Catalog.ПричиныДисквалификации.Attribute.Описание" id="31b4d0a2-ae41-5252-9753-4d82c22f67e2"/>
 			<Metadata name="Catalog.ПричиныДисквалификации.Attribute.ТребуетКомментарий" id="6f5a9789-a569-5dda-8d0c-49f3dca64362"/>
 			<Metadata name="Catalog.ПричиныДисквалификации.Attribute.ВнешнийКод" id="893f0186-d695-5686-8481-a65b812af36d"/>
 		</Metadata>
-		<Metadata name="Catalog.Сезоны" id="181167e4-7a6c-5e1a-8be3-a5924538b049" configVersion="a7396c8fc8774145b5f1a754b38f2ef200000000">
+		<Metadata name="Catalog.Сезоны" id="181167e4-7a6c-5e1a-8be3-a5924538b049" configVersion="510ab18aec7cc74ab5dcb6f0d521069900000000">
 			<Metadata name="Catalog.Сезоны.Attribute.ДатаОкончания" id="4c32fa11-2922-59ed-84ee-f532ecb5221d"/>
 			<Metadata name="Catalog.Сезоны.Attribute.ДатаНачала" id="8a4327f0-a46b-50d6-8a78-0e37df83736b"/>
 			<Metadata name="Catalog.Сезоны.Attribute.Текущий" id="ee8b399e-a778-57f4-b3ed-52bac4f2a9df"/>
 		</Metadata>
-		<Metadata name="Catalog.Соревнования" id="2fe9e289-91e0-5721-9395-776f3d2caf44" configVersion="eda853415cbfe64b96895876ff8d5a3a00000000">
+		<Metadata name="Catalog.Соревнования" id="2fe9e289-91e0-5721-9395-776f3d2caf44" configVersion="114d0eb82745f74f8c71b8aed7287c6f00000000">
 			<Metadata name="Catalog.Соревнования.Attribute.Статус" id="3fcdcebc-a8c4-5df5-a2f5-b4c95d43d0c7"/>
 			<Metadata name="Catalog.Соревнования.Attribute.СпособПодсчета" id="48008a7b-b52c-5aff-8a5e-850c4f768c08"/>
 			<Metadata name="Catalog.Соревнования.Attribute.СпортивныйОбъект" id="60c89dfd-4b59-503c-9c50-80943b6ce239"/>
@@ -95,25 +101,25 @@
 			<Metadata name="Catalog.Соревнования.Attribute.Сезон" id="b4c5440a-2caa-5ec8-b883-39efd3185ce3"/>
 			<Metadata name="Catalog.Соревнования.Attribute.ВидСпорта" id="eb6698ef-aa2c-50b3-8b41-d8bec2f5493f"/>
 		</Metadata>
-		<Metadata name="Catalog.СпортивныеОбъекты" id="df38eb41-dfca-5567-a89d-7ed67405ac4c" configVersion="e467fa8d2060ef4e9140048f8214656b00000000">
+		<Metadata name="Catalog.СпортивныеОбъекты" id="df38eb41-dfca-5567-a89d-7ed67405ac4c" configVersion="049cb31bd8f80243a7b7d0a9a8c1e31100000000">
 			<Metadata name="Catalog.СпортивныеОбъекты.Attribute.Организация" id="1c3f5007-1854-5990-92a9-2beae6c2e1c9"/>
 			<Metadata name="Catalog.СпортивныеОбъекты.Attribute.Телефон" id="9ba24fa0-ba71-5076-8cf2-a12b9aa2f60b"/>
 			<Metadata name="Catalog.СпортивныеОбъекты.Attribute.Адрес" id="c5867bd3-b8ad-5a18-a956-25247d57126f"/>
 			<Metadata name="Catalog.СпортивныеОбъекты.Attribute.Вместимость" id="e03ae89d-4e87-567b-b307-8fc097a510ae"/>
 		</Metadata>
-		<Metadata name="Catalog.СпортивныеОрганизации" id="aa2757ee-4c99-54dc-8259-e7e6dc4367ba" configVersion="cd79fb91e9552748be6e48e9608dc30700000000">
+		<Metadata name="Catalog.СпортивныеОрганизации" id="aa2757ee-4c99-54dc-8259-e7e6dc4367ba" configVersion="fd208b2677c5544d96d25d6027b14ef700000000">
 			<Metadata name="Catalog.СпортивныеОрганизации.Attribute.Телефон" id="515c1444-a342-59a3-8f65-d3b23915687a"/>
 			<Metadata name="Catalog.СпортивныеОрганизации.Attribute.ОтветственноеЛицо" id="91f4b2a0-22eb-51e8-a12a-a4ad0f18136e"/>
 			<Metadata name="Catalog.СпортивныеОрганизации.Attribute.ИНН" id="a88ef269-2c55-56fd-aa88-4a2bfd6030ad"/>
 			<Metadata name="Catalog.СпортивныеОрганизации.Attribute.ЭлектроннаяПочта" id="eb0998dc-1da5-5939-8453-7c837985a8ee"/>
 			<Metadata name="Catalog.СпортивныеОрганизации.Attribute.Город" id="ee1cceae-e948-51b0-8eee-06abeab9aca8"/>
 		</Metadata>
-		<Metadata name="Catalog.СпортивныеРазряды" id="2221a82e-3fa5-58a5-8ac0-492889309c49" configVersion="8f4c4076663a8f43bc425a6db054f4dd00000000">
+		<Metadata name="Catalog.СпортивныеРазряды" id="2221a82e-3fa5-58a5-8ac0-492889309c49" configVersion="0a543789dac51b4da4956fcb60de1f2e00000000">
 			<Metadata name="Catalog.СпортивныеРазряды.Attribute.Описание" id="18ee6f02-8b67-5542-aecf-234c29627308"/>
 			<Metadata name="Catalog.СпортивныеРазряды.Attribute.ВидСпорта" id="7c7252e7-814e-55ce-9d51-ffb41e4b28e1"/>
 			<Metadata name="Catalog.СпортивныеРазряды.Attribute.Уровень" id="957a2d10-c0bd-5460-88a0-7bd05d2db15d"/>
 		</Metadata>
-		<Metadata name="Catalog.Спортсмены" id="09e6b832-a358-5229-9efa-3dae67bed4ed" configVersion="064bb74393beb54e849e28a5b365270f00000000">
+		<Metadata name="Catalog.Спортсмены" id="09e6b832-a358-5229-9efa-3dae67bed4ed" configVersion="d310ad212c34a244ac421cbdcf30391100000000">
 			<Metadata name="Catalog.Спортсмены.Attribute.Разряд" id="09398369-0c84-55f5-aace-7a62e0c57ac3"/>
 			<Metadata name="Catalog.Спортсмены.Attribute.МедицинскийДопускДо" id="73bd1830-8785-5418-90e7-f1991572d76c"/>
 			<Metadata name="Catalog.Спортсмены.Attribute.НомерДокумента" id="9fd422c5-7b54-534f-8eb7-cb1acc8510b6"/>
@@ -123,42 +129,44 @@
 			<Metadata name="Catalog.Спортсмены.Attribute.ДатаРождения" id="fe8fefcb-0474-51f8-904b-d3e2749c1a91"/>
 			<Metadata name="Catalog.Спортсмены.Attribute.Пол" id="ff361f4e-ea86-5c9b-8a42-9ef10f0935ba"/>
 		</Metadata>
-		<Metadata name="Catalog.Судьи" id="105aa431-043c-5c0f-9ff4-eedf4fda131f" configVersion="a19afafe801f2b44a67399092133621f00000000">
+		<Metadata name="Catalog.Судьи" id="105aa431-043c-5c0f-9ff4-eedf4fda131f" configVersion="47b0b0948547d047ae186d39a08c66f700000000">
 			<Metadata name="Catalog.Судьи.Attribute.Организация" id="7332f083-bff3-56b8-8c25-bdf5c10e36b3"/>
 			<Metadata name="Catalog.Судьи.Attribute.Телефон" id="8adb13e7-c92e-5475-8883-488739eb4fb7"/>
 			<Metadata name="Catalog.Судьи.Attribute.ДействуетДо" id="8d7b5003-db4c-5f7b-a8a1-807cc2e34bfb"/>
 			<Metadata name="Catalog.Судьи.Attribute.КатегорияСудьи" id="a2bd5136-184b-5dc5-8b07-7efefb60c0b6"/>
 			<Metadata name="Catalog.Судьи.Attribute.ЭлектроннаяПочта" id="f82d884d-5359-5d34-a741-a940c65cc8cc"/>
 		</Metadata>
-		<Metadata name="Catalog.ТипыСоревнований" id="b7b14654-9eca-56de-b111-0851f5b91100" configVersion="33b675757b93e94aa78100fdc3cabdf300000000">
+		<Metadata name="Catalog.ТипыСоревнований" id="b7b14654-9eca-56de-b111-0851f5b91100" configVersion="f53c1bf165769f4c9eca82539c7d041300000000">
 			<Metadata name="Catalog.ТипыСоревнований.Attribute.СистемаПроведения" id="00782bc0-cabe-5fa7-94e8-ce3777819510"/>
 			<Metadata name="Catalog.ТипыСоревнований.Attribute.Описание" id="37bc7b85-a6a7-5340-b1cc-893e26e6e786"/>
 			<Metadata name="Catalog.ТипыСоревнований.Attribute.Индивидуальное" id="5da2ca6d-14ff-58e8-821d-b44d383c61f1"/>
 			<Metadata name="Catalog.ТипыСоревнований.Attribute.Командное" id="79932185-5886-5f37-bead-bfedf928721b"/>
 		</Metadata>
-		<Metadata name="Catalog.Тренеры" id="47a3bf25-4dee-5c45-9335-038212e6a3c0" configVersion="5dea370b59b7a4498c780ac927cfcf6a00000000">
+		<Metadata name="Catalog.Тренеры" id="47a3bf25-4dee-5c45-9335-038212e6a3c0" configVersion="5f28125c4139474a85b0dd05d9cbca0d00000000">
 			<Metadata name="Catalog.Тренеры.Attribute.Телефон" id="0cd3e221-39f2-5129-a819-9fb1337697c9"/>
 			<Metadata name="Catalog.Тренеры.Attribute.ДатаРождения" id="6a3219ec-4c22-59ed-a787-7b4e11fdc564"/>
 			<Metadata name="Catalog.Тренеры.Attribute.Организация" id="6f05ec38-a797-5464-9bfe-658953978c2a"/>
 			<Metadata name="Catalog.Тренеры.Attribute.ЭлектроннаяПочта" id="6fb5a5ce-a08d-5911-a66f-6abb8bc5b27a"/>
 			<Metadata name="Catalog.Тренеры.Attribute.Квалификация" id="dfd72ee7-e706-5285-870d-872ec18f00a0"/>
 		</Metadata>
-		<Metadata name="CommonModule.СпортивныеФункции" id="975cdc5b-4cc9-5d83-aaa0-8023c5ad6116" configVersion="e9544515d5cc324ca809bf6421ad561400000000"/>
-		<Metadata name="CommonModule.СпортивныеФункции.Module" id="975cdc5b-4cc9-5d83-aaa0-8023c5ad6116.0" configVersion="c86af2137cf68748862501bcaff1306f00000000"/>
-		<Metadata name="Configuration.SportsCompetition" id="c4818289-a3d3-4fab-bb7b-a18ae7f576a1" configVersion="0adc946cfe95da4bbc65a98f37960a8600000000"/>
-		<Metadata name="Configuration.SportsCompetition.ManagedApplicationModule" id="32dabe6c-9c50-4408-81ca-2b9000d97cec.6" configVersion="48aeb6c08ccbbb45b2509581ffc96be200000000"/>
-		<Metadata name="Constant.НаименованиеСоревнований" id="a4d0106b-7fcc-4371-8e16-0bb82b504921" configVersion="7ecdc5955f175e46b09229ebd8de478600000000"/>
-		<Metadata name="Constant.ШагНачисленияБаллов" id="9fc1ff3e-226a-4dec-8921-3bcf23c3f3ac" configVersion="fb2c89d313a13644b93101f5761212af00000000"/>
-		<Metadata name="DataProcessor.СформироватьТурнирнуюСетку" id="8eb5b336-8572-5966-ba64-cfec833d659f" configVersion="7549ec42c959b14e88da41d32005691600000000"/>
-		<Metadata name="Document.ДисквалификацияУчастника" id="230305bf-a749-5de8-82c8-afa68265e5c3" configVersion="ce83f52924224b41bd3e691087104cb000000000">
+		<Metadata name="CommonModule.СпортивныеФункции" id="975cdc5b-4cc9-5d83-aaa0-8023c5ad6116" configVersion="b9bf5380932bcd40b84eb0fc4deb38b900000000"/>
+		<Metadata name="CommonModule.СпортивныеФункции.Module" id="975cdc5b-4cc9-5d83-aaa0-8023c5ad6116.0" configVersion="afe8ffe9d8c3cb46903023b84060e40f00000000"/>
+		<Metadata name="Configuration.ОхаловАндрейАлександрович_70190205" id="c4818289-a3d3-4fab-bb7b-a18ae7f576a1" configVersion="919f3f490fd186479b4c3f03e036550600000000"/>
+		<Metadata name="Configuration.ОхаловАндрейАлександрович_70190205.ManagedApplicationModule" id="32dabe6c-9c50-4408-81ca-2b9000d97cec.6" configVersion="677038b14f8cb24e90997a0515cb754d00000000"/>
+		<Metadata name="Constant.НаименованиеСоревнований" id="a4d0106b-7fcc-4371-8e16-0bb82b504921" configVersion="0bfb80f8ed711243841120b3614c483b00000000"/>
+		<Metadata name="Constant.ШагНачисленияБаллов" id="9fc1ff3e-226a-4dec-8921-3bcf23c3f3ac" configVersion="e8901087974d9a4a80461486993a482b00000000"/>
+		<Metadata name="DataProcessor.СформироватьТурнирнуюСетку" id="8eb5b336-8572-5966-ba64-cfec833d659f" configVersion="c600809312b05549a20b403013ae2ceb00000000"/>
+		<Metadata name="DataProcessor.СформироватьТурнирнуюСетку.Form.ФормаТурнирнойСетки" id="aa1de469-d21d-5c99-87ee-d355e4b4b606" configVersion="6f5d07204a2b5e4bb07c7d07bff4cd2900000000"/>
+		<Metadata name="DataProcessor.СформироватьТурнирнуюСетку.Form.ФормаТурнирнойСетки.Form" id="aa1de469-d21d-5c99-87ee-d355e4b4b606.0" configVersion="173d08a712104543898afe152c5cac0700000000"/>
+		<Metadata name="Document.ДисквалификацияУчастника" id="230305bf-a749-5de8-82c8-afa68265e5c3" configVersion="2779dbc776fe714a88fffafafe86036600000000">
 			<Metadata name="Document.ДисквалификацияУчастника.Attribute.Команда" id="104d8eca-92c0-53a8-8d10-02946be39b01"/>
 			<Metadata name="Document.ДисквалификацияУчастника.Attribute.Комментарий" id="4327985f-9c7b-5c8c-9045-d10817dd4b7a"/>
 			<Metadata name="Document.ДисквалификацияУчастника.Attribute.Спортсмен" id="897bc052-1f7a-5645-a8d3-6d2c0c9efab0"/>
 			<Metadata name="Document.ДисквалификацияУчастника.Attribute.Причина" id="d204bebd-9376-50d7-9d48-d0e641e97f89"/>
 			<Metadata name="Document.ДисквалификацияУчастника.Attribute.Соревнование" id="f1e4a3a9-ddd5-51bd-9404-557167dcffec"/>
 		</Metadata>
-		<Metadata name="Document.ДисквалификацияУчастника.ObjectModule" id="230305bf-a749-5de8-82c8-afa68265e5c3.0" configVersion="2ee031b755803447b84ec1326b448dc600000000"/>
-		<Metadata name="Document.ДопускУчастника" id="1ee42b7b-ce18-5f61-abe2-e283e28744b2" configVersion="d065a57342eed849a046055a89d154ba00000000">
+		<Metadata name="Document.ДисквалификацияУчастника.ObjectModule" id="230305bf-a749-5de8-82c8-afa68265e5c3.0" configVersion="c8716e4462cd534091403f9d7da9694900000000"/>
+		<Metadata name="Document.ДопускУчастника" id="1ee42b7b-ce18-5f61-abe2-e283e28744b2" configVersion="cb8021287617b0448110aa88762e7afe00000000">
 			<Metadata name="Document.ДопускУчастника.Attribute.Дисциплина" id="129bf284-c32c-5adc-a565-33aa9e264510"/>
 			<Metadata name="Document.ДопускУчастника.Attribute.Соревнование" id="2cba6bf8-da34-53bf-ac1f-efa3fe054795"/>
 			<Metadata name="Document.ДопускУчастника.Attribute.Команда" id="2defe5c3-a2b7-5423-bbbf-1d7c7af9cc9b"/>
@@ -166,15 +174,15 @@
 			<Metadata name="Document.ДопускУчастника.Attribute.Основание" id="c5e94232-3d00-5f6e-adf0-47e79bbf678f"/>
 			<Metadata name="Document.ДопускУчастника.Attribute.Спортсмен" id="d5d92ee3-8c1b-58e5-b52d-a968d3440a64"/>
 		</Metadata>
-		<Metadata name="Document.ДопускУчастника.ObjectModule" id="1ee42b7b-ce18-5f61-abe2-e283e28744b2.0" configVersion="330d9241f4484d43acb8ee45e78f2c2d00000000"/>
-		<Metadata name="Document.ЗакрытиеСоревнования" id="7b61b961-914a-54ac-9234-52ce5dfb0fbc" configVersion="75ce57af0c456645aba28e02028718c200000000">
+		<Metadata name="Document.ДопускУчастника.ObjectModule" id="1ee42b7b-ce18-5f61-abe2-e283e28744b2.0" configVersion="424dc428c20f764ba2437071ab31f0f900000000"/>
+		<Metadata name="Document.ЗакрытиеСоревнования" id="7b61b961-914a-54ac-9234-52ce5dfb0fbc" configVersion="37085bf9d72c734bba30d52a6edbf34200000000">
 			<Metadata name="Document.ЗакрытиеСоревнования.Attribute.ДатаЗакрытия" id="1a7c86ed-07c8-53eb-9ab2-abff4d9324bb"/>
 			<Metadata name="Document.ЗакрытиеСоревнования.Attribute.Комментарий" id="4e956eb7-3bbc-509f-b0d5-219b346affbc"/>
 			<Metadata name="Document.ЗакрытиеСоревнования.Attribute.Соревнование" id="9101cd1b-89d6-59df-8b2a-509eb5ea0a70"/>
 			<Metadata name="Document.ЗакрытиеСоревнования.Attribute.Ответственный" id="91e663a5-e910-5794-bd03-d578db08678c"/>
 		</Metadata>
-		<Metadata name="Document.ЗакрытиеСоревнования.ObjectModule" id="7b61b961-914a-54ac-9234-52ce5dfb0fbc.0" configVersion="d53b0cc0bfd9c545b55d1238a056900b00000000"/>
-		<Metadata name="Document.ЗаявкаНаУчастие" id="98d3f5c6-3b78-56ff-a3ed-2ccbd84d67f7" configVersion="0c7b8abd09efd242867074a98b01812300000000">
+		<Metadata name="Document.ЗакрытиеСоревнования.ObjectModule" id="7b61b961-914a-54ac-9234-52ce5dfb0fbc.0" configVersion="4c0b4ae72512eb468a9824df6528d77800000000"/>
+		<Metadata name="Document.ЗаявкаНаУчастие" id="98d3f5c6-3b78-56ff-a3ed-2ccbd84d67f7" configVersion="ef8d75e0336a7c4990280b295178202c00000000">
 			<Metadata name="Document.ЗаявкаНаУчастие.Attribute.Команда" id="2938699e-9e00-5e3d-a898-6218a501acd7"/>
 			<Metadata name="Document.ЗаявкаНаУчастие.Attribute.Дисциплина" id="2c1b3f1a-3144-514d-bed7-fb139c59176d"/>
 			<Metadata name="Document.ЗаявкаНаУчастие.Attribute.Статус" id="383d331b-304e-5ef7-a357-1174b981dae2"/>
@@ -183,8 +191,8 @@
 			<Metadata name="Document.ЗаявкаНаУчастие.Attribute.Соревнование" id="7992eef9-e5db-5476-8eea-e06de7a452d4"/>
 			<Metadata name="Document.ЗаявкаНаУчастие.Attribute.Категория" id="ac4481ba-7370-5124-a33b-2d692d596d99"/>
 		</Metadata>
-		<Metadata name="Document.ЗаявкаНаУчастие.ObjectModule" id="98d3f5c6-3b78-56ff-a3ed-2ccbd84d67f7.0" configVersion="17c593a5c3bf174a9b3f09e032d76ff800000000"/>
-		<Metadata name="Document.КорректировкаРезультата" id="b1ddf719-4ccd-5ad4-b7ae-9e1dacfb7fd9" configVersion="0f3b4e56c7fd2342acbf29cb27bd0aa800000000">
+		<Metadata name="Document.ЗаявкаНаУчастие.ObjectModule" id="98d3f5c6-3b78-56ff-a3ed-2ccbd84d67f7.0" configVersion="0f1b04b388a6ca4d946bd50962e3304300000000"/>
+		<Metadata name="Document.КорректировкаРезультата" id="b1ddf719-4ccd-5ad4-b7ae-9e1dacfb7fd9" configVersion="c492370d5a52fb41b98f1021197effad00000000">
 			<Metadata name="Document.КорректировкаРезультата.Attribute.Спортсмен" id="69509322-da2a-5aad-b949-f8796163aed3"/>
 			<Metadata name="Document.КорректировкаРезультата.Attribute.Дисциплина" id="6efaa64f-d142-5ace-a22f-9f29c4dc987d"/>
 			<Metadata name="Document.КорректировкаРезультата.Attribute.НовоеМесто" id="7528feba-8590-530f-ad46-b45e00118444"/>
@@ -193,8 +201,8 @@
 			<Metadata name="Document.КорректировкаРезультата.Attribute.Команда" id="e15af2a0-32ee-5b59-b2d9-b21eb6f20312"/>
 			<Metadata name="Document.КорректировкаРезультата.Attribute.СтароеМесто" id="e9220cfb-75c8-5643-a047-c39232eda5ca"/>
 		</Metadata>
-		<Metadata name="Document.КорректировкаРезультата.ObjectModule" id="b1ddf719-4ccd-5ad4-b7ae-9e1dacfb7fd9.0" configVersion="684458ed59d58c40b2c3a8d6f5826bd700000000"/>
-		<Metadata name="Document.НаграждениеУчастников" id="1624420a-41af-563c-85bb-49c8db375b6e" configVersion="282df4b45065ae43bcf4532d884e124f00000000">
+		<Metadata name="Document.КорректировкаРезультата.ObjectModule" id="b1ddf719-4ccd-5ad4-b7ae-9e1dacfb7fd9.0" configVersion="d68e8a1506bda14c8a24fbb4343b01a600000000"/>
+		<Metadata name="Document.НаграждениеУчастников" id="1624420a-41af-563c-85bb-49c8db375b6e" configVersion="a6d6d37b51f5ae4db1d4c248acfdba7900000000">
 			<Metadata name="Document.НаграждениеУчастников.Attribute.Спортсмен" id="3cba06a0-94a9-52ee-8f6b-eb821257e95c"/>
 			<Metadata name="Document.НаграждениеУчастников.Attribute.Соревнование" id="4aea1c8e-c0a7-51dd-a64b-77c1f3903fd2"/>
 			<Metadata name="Document.НаграждениеУчастников.Attribute.Награда" id="7d6c3e2a-3d87-5474-a674-5aa66ea3a443"/>
@@ -202,16 +210,16 @@
 			<Metadata name="Document.НаграждениеУчастников.Attribute.Дисциплина" id="b941d2de-b189-5c5d-b8ca-a7317290d706"/>
 			<Metadata name="Document.НаграждениеУчастников.Attribute.Команда" id="cbf9db57-90c9-547a-a711-b27c9aa06aba"/>
 		</Metadata>
-		<Metadata name="Document.НаграждениеУчастников.ObjectModule" id="1624420a-41af-563c-85bb-49c8db375b6e.0" configVersion="2f3fba5343149940afb517b792c57ca600000000"/>
-		<Metadata name="Document.НазначениеСудей" id="ef696bbc-b866-538c-9879-493d65de9f23" configVersion="5961ff564f9bbc459fd07709d88b5e3100000000">
+		<Metadata name="Document.НаграждениеУчастников.ObjectModule" id="1624420a-41af-563c-85bb-49c8db375b6e.0" configVersion="a68571c31859004ab5c06f7a4c047d4b00000000"/>
+		<Metadata name="Document.НазначениеСудей" id="ef696bbc-b866-538c-9879-493d65de9f23" configVersion="4ad35cbbdd100a4695ca5a399e175d8400000000">
 			<Metadata name="Document.НазначениеСудей.Attribute.Судья" id="0c5be0fa-35a5-528a-b10e-49135a7eebf2"/>
 			<Metadata name="Document.НазначениеСудей.Attribute.Дисциплина" id="213849e7-05d7-588d-9c09-382f9619d1ca"/>
 			<Metadata name="Document.НазначениеСудей.Attribute.ГлавныйСудья" id="3ac11967-b495-5550-9fc7-16809f6716a4"/>
 			<Metadata name="Document.НазначениеСудей.Attribute.Соревнование" id="7c054036-fbf4-53d1-8ae6-96520e1e8cba"/>
 			<Metadata name="Document.НазначениеСудей.Attribute.ДатаНазначения" id="97947f2f-2336-545e-b80d-7c2c2544a4a3"/>
 		</Metadata>
-		<Metadata name="Document.НазначениеСудей.ObjectModule" id="ef696bbc-b866-538c-9879-493d65de9f23.0" configVersion="781de391cae160459baea814a70e019a00000000"/>
-		<Metadata name="Document.РегистрацияРезультата" id="e591efa7-8df7-5d6e-9b50-e6d3380eac55" configVersion="fb96871cc4074c4eab4e6c0fb23e687400000000">
+		<Metadata name="Document.НазначениеСудей.ObjectModule" id="ef696bbc-b866-538c-9879-493d65de9f23.0" configVersion="dd58950b10fa694082f1190c390751ed00000000"/>
+		<Metadata name="Document.РегистрацияРезультата" id="e591efa7-8df7-5d6e-9b50-e6d3380eac55" configVersion="c5e41cc736029b4e80ab8328faf23e8e00000000">
 			<Metadata name="Document.РегистрацияРезультата.Attribute.Баллы" id="0801990e-dade-58a8-a4ee-691645468604"/>
 			<Metadata name="Document.РегистрацияРезультата.Attribute.Команда" id="216d2176-795e-5bf7-a336-b64c7d9d8db0"/>
 			<Metadata name="Document.РегистрацияРезультата.Attribute.Дисциплина" id="738e7217-101f-59ea-b23c-1ed22e2a92b4"/>
@@ -221,8 +229,8 @@
 			<Metadata name="Document.РегистрацияРезультата.Attribute.Соревнование" id="d28428b9-3df3-500f-93ba-e81c19bc7a28"/>
 			<Metadata name="Document.РегистрацияРезультата.Attribute.Протокол" id="d475615d-a49c-524f-b129-d9902e55e4e3"/>
 		</Metadata>
-		<Metadata name="Document.РегистрацияРезультата.ObjectModule" id="e591efa7-8df7-5d6e-9b50-e6d3380eac55.0" configVersion="508a226105201b49903ae72b61ebc75b00000000"/>
-		<Metadata name="Document.РезервированиеПлощадки" id="6e7a2623-8cdd-5a1a-9855-4236d96cbe31" configVersion="a57fe1ac45edba4dbfcce11d178d460b00000000">
+		<Metadata name="Document.РегистрацияРезультата.ObjectModule" id="e591efa7-8df7-5d6e-9b50-e6d3380eac55.0" configVersion="6c3d93f11fc10245ae7e87384af478e300000000"/>
+		<Metadata name="Document.РезервированиеПлощадки" id="6e7a2623-8cdd-5a1a-9855-4236d96cbe31" configVersion="a15f01c39963074690b43d4e50337c7a00000000">
 			<Metadata name="Document.РезервированиеПлощадки.Attribute.КоличествоСлотов" id="68353374-decf-538b-ae73-66c306bd1825"/>
 			<Metadata name="Document.РезервированиеПлощадки.Attribute.ДатаОкончания" id="7a18f4e8-6624-5724-9b79-230dc81cf0d4"/>
 			<Metadata name="Document.РезервированиеПлощадки.Attribute.Дисциплина" id="a716d165-1ba4-529b-81bf-7c9f5fe42794"/>
@@ -230,15 +238,15 @@
 			<Metadata name="Document.РезервированиеПлощадки.Attribute.Соревнование" id="ccc49d32-426f-5030-aa14-b3131b2e9805"/>
 			<Metadata name="Document.РезервированиеПлощадки.Attribute.Площадка" id="d6b52a4e-f65a-54fe-a261-8f58a86e6e1f"/>
 		</Metadata>
-		<Metadata name="Document.РезервированиеПлощадки.ObjectModule" id="6e7a2623-8cdd-5a1a-9855-4236d96cbe31.0" configVersion="09d3f479e1f1924494a86f8f3be1ff7000000000"/>
-		<Metadata name="Document.СозданиеСоревнования" id="111958df-3f4e-5b51-98e6-4611c4e45542" configVersion="a0d33ccedba2a94ca251886beea5037500000000">
+		<Metadata name="Document.РезервированиеПлощадки.ObjectModule" id="6e7a2623-8cdd-5a1a-9855-4236d96cbe31.0" configVersion="b1d9163f25a4e543a71b2558cbccebb300000000"/>
+		<Metadata name="Document.СозданиеСоревнования" id="111958df-3f4e-5b51-98e6-4611c4e45542" configVersion="ad6dffee15a5174c9d1f53b073030eb700000000">
 			<Metadata name="Document.СозданиеСоревнования.Attribute.ДатаУтверждения" id="374d77cd-a82c-5a71-9462-6bfa94e1ba4d"/>
 			<Metadata name="Document.СозданиеСоревнования.Attribute.Комментарий" id="83477452-2ac9-53e2-ae35-85c5aeb4f4e5"/>
 			<Metadata name="Document.СозданиеСоревнования.Attribute.Соревнование" id="cd5aee73-00a7-530e-8b9b-9af31c8b30c7"/>
 			<Metadata name="Document.СозданиеСоревнования.Attribute.Ответственный" id="de8f1bf7-8c3e-5a79-b805-a5da946b4f4a"/>
 		</Metadata>
-		<Metadata name="Document.СозданиеСоревнования.ObjectModule" id="111958df-3f4e-5b51-98e6-4611c4e45542.0" configVersion="8591bb331958864a87b8a7ee528baf4900000000"/>
-		<Metadata name="Document.ФормированиеРасписания" id="049fe7d3-a6a1-5a90-8a16-24d1793ca702" configVersion="194eaa1be0d9ea49aa32f3f1a70f0d5200000000">
+		<Metadata name="Document.СозданиеСоревнования.ObjectModule" id="111958df-3f4e-5b51-98e6-4611c4e45542.0" configVersion="4280b55917f45c45a26ee1564bed336800000000"/>
+		<Metadata name="Document.ФормированиеРасписания" id="049fe7d3-a6a1-5a90-8a16-24d1793ca702" configVersion="4b2bd7c380fa5f4dbeb4be70c00e1c8b00000000">
 			<Metadata name="Document.ФормированиеРасписания.Attribute.ДатаОкончания" id="31309273-63c4-5f52-98df-e8496f53934f"/>
 			<Metadata name="Document.ФормированиеРасписания.Attribute.НомерЭтапа" id="5e6e5cee-a94c-5f24-bea3-c9e6d73ac906"/>
 			<Metadata name="Document.ФормированиеРасписания.Attribute.Соревнование" id="64578406-974a-5db9-a60f-1afceacfc286"/>
@@ -246,40 +254,40 @@
 			<Metadata name="Document.ФормированиеРасписания.Attribute.ДатаНачала" id="7af78670-489c-54cc-8feb-8e1ecf5826ce"/>
 			<Metadata name="Document.ФормированиеРасписания.Attribute.Площадка" id="b0ffecb6-b5ba-50a1-a8a0-9fa87743b8fd"/>
 		</Metadata>
-		<Metadata name="Document.ФормированиеРасписания.ObjectModule" id="049fe7d3-a6a1-5a90-8a16-24d1793ca702.0" configVersion="1482a3bff6031145a0005aa811fea8fe00000000"/>
-		<Metadata name="Enum.СпособыПодсчета" id="76006edb-82ce-5393-9564-10c8d22988d3" configVersion="243064b0f125904aa8f8213da384b7c600000000">
+		<Metadata name="Document.ФормированиеРасписания.ObjectModule" id="049fe7d3-a6a1-5a90-8a16-24d1793ca702.0" configVersion="69eeb2602dc1b94190c2079c7a1f89ca00000000"/>
+		<Metadata name="Enum.СпособыПодсчета" id="76006edb-82ce-5393-9564-10c8d22988d3" configVersion="2428f8158aa7f24bb798237c54fe805500000000">
 			<Metadata name="Enum.СпособыПодсчета.EnumValue.ПоОчкам" id="598f0e35-ba94-50fb-8012-980996a89644"/>
 			<Metadata name="Enum.СпособыПодсчета.EnumValue.ПоМестам" id="7496f1af-c0a3-53da-9da5-fa2cc251416e"/>
 			<Metadata name="Enum.СпособыПодсчета.EnumValue.ПоВремени" id="79b5c5b7-af29-5809-bbce-6c099d5e73bb"/>
 			<Metadata name="Enum.СпособыПодсчета.EnumValue.ПоСетам" id="cf2a25e2-9ae1-5ff9-bc5f-cb894267b067"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыЗаявок" id="18ea7e8b-fcc7-530e-9c08-a2eaa9c048d4" configVersion="29f47fe7d84a6845b556f830a46cc43500000000">
+		<Metadata name="Enum.СтатусыЗаявок" id="18ea7e8b-fcc7-530e-9c08-a2eaa9c048d4" configVersion="1126e7dc2ca93f4689765d02b416834200000000">
 			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Допущена" id="57c2024c-d534-5c39-8eef-0cf13967cbfb"/>
 			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Отклонена" id="822fa235-d0ad-5a8a-9436-5fc89fa40264"/>
 			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Черновик" id="917a6249-bc14-50c5-a35f-7aa915270e23"/>
 			<Metadata name="Enum.СтатусыЗаявок.EnumValue.НаРассмотрении" id="a2536f4c-427c-5ad3-9eba-569844993591"/>
 			<Metadata name="Enum.СтатусыЗаявок.EnumValue.Отозвана" id="b4b4f614-4845-55fd-a9bd-fea193568895"/>
 		</Metadata>
-		<Metadata name="Enum.СтатусыСоревнований" id="98fbf665-f15b-5ea4-ac38-0bf4a9eae40b" configVersion="c50edb851d5a5d4e916413dd32c5dd7c00000000">
+		<Metadata name="Enum.СтатусыСоревнований" id="98fbf665-f15b-5ea4-ac38-0bf4a9eae40b" configVersion="b56f1af2ab81d64d8a1199a6d3b086b400000000">
 			<Metadata name="Enum.СтатусыСоревнований.EnumValue.Регистрация" id="80671799-973f-54e0-8798-9356047fb307"/>
 			<Metadata name="Enum.СтатусыСоревнований.EnumValue.Подготовка" id="8bc66525-5899-580e-980f-36440e2bc639"/>
 			<Metadata name="Enum.СтатусыСоревнований.EnumValue.Отменено" id="d975cb8d-d3ff-5d01-adda-13e946faf2b2"/>
 			<Metadata name="Enum.СтатусыСоревнований.EnumValue.Проведение" id="dbc75899-c4ae-5361-9e8c-fd1bd6f71735"/>
 			<Metadata name="Enum.СтатусыСоревнований.EnumValue.Завершено" id="f3531ced-83da-5863-8479-14968e85858b"/>
 		</Metadata>
-		<Metadata name="Enum.ТипыЗачета" id="b6488c19-2a5b-58a3-a1f4-dea44d421c15" configVersion="7873a70645fd9340953104eafc2acb4d00000000">
+		<Metadata name="Enum.ТипыЗачета" id="b6488c19-2a5b-58a3-a1f4-dea44d421c15" configVersion="a5b5e6fd322dfe4f88ff6a04f454d94e00000000">
 			<Metadata name="Enum.ТипыЗачета.EnumValue.Общий" id="31d089d3-c5cd-5856-b0fa-8c46b20dc921"/>
 			<Metadata name="Enum.ТипыЗачета.EnumValue.Личный" id="328b7d83-1fba-5de9-b4ef-4e90802e5fcc"/>
 			<Metadata name="Enum.ТипыЗачета.EnumValue.Командный" id="5805658a-18bf-50f6-9f04-7fc48242be19"/>
 		</Metadata>
-		<Metadata name="InformationRegister.НазначенияСудей" id="eec3b83a-1afe-5f01-bfd6-c8b06485c382" configVersion="d33255c8cad4134bb31512cbcdb626fa00000000">
+		<Metadata name="InformationRegister.НазначенияСудей" id="eec3b83a-1afe-5f01-bfd6-c8b06485c382" configVersion="5e06a6ba189f6149938525da3aa91c6200000000">
 			<Metadata name="InformationRegister.НазначенияСудей.Dimension.Соревнование" id="0581d87a-862a-50cc-a492-0637a533f1c6"/>
 			<Metadata name="InformationRegister.НазначенияСудей.Resource.ДатаНазначения" id="13bf57b5-6f69-5b99-a50c-fa7cb94a9804"/>
 			<Metadata name="InformationRegister.НазначенияСудей.Dimension.Дисциплина" id="32eaa776-8e77-5856-9490-4a95b2f47f38"/>
 			<Metadata name="InformationRegister.НазначенияСудей.Resource.ГлавныйСудья" id="847a79a4-4798-5e62-a33a-46a5cdde91af"/>
 			<Metadata name="InformationRegister.НазначенияСудей.Dimension.Судья" id="a759cef7-56bc-5ef4-ac7e-885d292576da"/>
 		</Metadata>
-		<Metadata name="InformationRegister.РасписаниеЭтапов" id="f12d52c5-5897-5bcc-8435-5704612961db" configVersion="45bfd21bc6a2e84c8f1a120e3783215800000000">
+		<Metadata name="InformationRegister.РасписаниеЭтапов" id="f12d52c5-5897-5bcc-8435-5704612961db" configVersion="cc274a63fa886349b8cac0147f32e3f100000000">
 			<Metadata name="InformationRegister.РасписаниеЭтапов.Dimension.Дисциплина" id="0c488aa5-bc44-53db-9637-7785f84f7f5f"/>
 			<Metadata name="InformationRegister.РасписаниеЭтапов.Resource.НомерЭтапа" id="1b873b27-b96a-5eda-99b3-8b4337a6d96c"/>
 			<Metadata name="InformationRegister.РасписаниеЭтапов.Resource.ДатаНачала" id="3d88cdf9-4a9f-5ad1-963a-0766d70880be"/>
@@ -287,33 +295,43 @@
 			<Metadata name="InformationRegister.РасписаниеЭтапов.Dimension.Соревнование" id="da528b16-de63-5d9b-bb79-76ea1dea8840"/>
 			<Metadata name="InformationRegister.РасписаниеЭтапов.Resource.ДатаОкончания" id="eee14424-54f0-5240-84ea-4ae5c72e82af"/>
 		</Metadata>
-		<Metadata name="Language.Русский" id="ca013e8e-f475-41e5-9b51-5f1514fb5d85" configVersion="31436cccb8cf484ba0b8ac6c4978d5fc00000000"/>
-		<Metadata name="Report.ЗаявкиИДопуск" id="3dc50cb6-b11f-5fc2-a217-d4bf59ae0e6f" configVersion="26ec785f9adcd74ebb440da578e91bdf00000000"/>
-		<Metadata name="Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных" id="fd7358a9-abac-5743-b02c-d27277862719" configVersion="5228f166b7e7924b9801abe9150da6d300000000"/>
-		<Metadata name="Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="fd7358a9-abac-5743-b02c-d27277862719.0" configVersion="6700bba9434ba942896ba353317a625000000000"/>
-		<Metadata name="Report.КалендарьСоревнований" id="c0f33ee3-0667-5993-8e57-1e7bf11ff493" configVersion="57276901b1ef274cb5571b6a7dad352f00000000"/>
-		<Metadata name="Report.КалендарьСоревнований.Template.ОсновнаяСхемаКомпоновкиДанных" id="50af04c5-0f57-5d75-8728-4f3f809c9225" configVersion="51eff98f267f17499c6fb13169b13c8c00000000"/>
-		<Metadata name="Report.КалендарьСоревнований.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="50af04c5-0f57-5d75-8728-4f3f809c9225.0" configVersion="c74808d783edb0409b166f98c3c85c2f00000000"/>
-		<Metadata name="Report.КомандныйЗачет" id="d66b08ce-37f4-5665-965a-9c8dd3b96dd2" configVersion="9b6dd0290042b4438ccfcc9a028379e500000000"/>
-		<Metadata name="Report.КомандныйЗачет.Template.ОсновнаяСхемаКомпоновкиДанных" id="189f96d2-c5d5-5cfe-8266-815ffd28bbc4" configVersion="dc20ee63f9aabd4da72c79078c431ebc00000000"/>
-		<Metadata name="Report.КомандныйЗачет.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="189f96d2-c5d5-5cfe-8266-815ffd28bbc4.0" configVersion="dcb62f9dc7c6d14abde2a69ad4e8afbf00000000"/>
-		<Metadata name="Report.ЛичныеРезультаты" id="70bbe1be-d5df-514e-bb03-04d352600d92" configVersion="edf90eccce93034bbedbc5b64870cd9f00000000"/>
-		<Metadata name="Report.ЛичныеРезультаты.Template.ОсновнаяСхемаКомпоновкиДанных" id="90b5f514-f3f3-5a1e-af2f-76c5f4ec6a35" configVersion="59cf908155775c4e90e1464c3e2c57c100000000"/>
-		<Metadata name="Report.ЛичныеРезультаты.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="90b5f514-f3f3-5a1e-af2f-76c5f4ec6a35.0" configVersion="a4a95b20af0a7e4eb92aee9a229e2c1100000000"/>
-		<Metadata name="Report.РасписаниеИСудьи" id="2f4e9a10-b5f6-5836-937a-b2f618512964" configVersion="0f6f64c4ed2d8d429bf654d7853d97ea00000000"/>
-		<Metadata name="Report.РасписаниеИСудьи.Template.ОсновнаяСхемаКомпоновкиДанных" id="f7956aad-9cf8-5774-a226-d169e503c614" configVersion="34d0d927283bee4c8d0baadfd39e646900000000"/>
-		<Metadata name="Report.РасписаниеИСудьи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f7956aad-9cf8-5774-a226-d169e503c614.0" configVersion="90329daf75eb5b44a67e546d5cb16df000000000"/>
-		<Metadata name="Role.АдминистраторСоревнований" id="d19d4adc-f25c-4cd1-a484-e55155b69889" configVersion="c20eca2f1df63e4794662c11a342e2a100000000"/>
-		<Metadata name="Role.АдминистраторСоревнований.Rights" id="d19d4adc-f25c-4cd1-a484-e55155b69889.0" configVersion="4725694d45213d48a25500220303321700000000"/>
-		<Metadata name="Role.ОрганизаторСоревнований" id="1412cbf6-f30f-433d-a8ac-4aefeb981aca" configVersion="a50babb77c8f194f9627f10dca11f25000000000"/>
-		<Metadata name="Role.ОрганизаторСоревнований.Rights" id="1412cbf6-f30f-433d-a8ac-4aefeb981aca.0" configVersion="58b0a165a0dfc14f96989845ca677e9300000000"/>
-		<Metadata name="Role.СудьяСоревнований" id="2642170d-f725-466f-9201-9d8000839dd4" configVersion="9beea21aa7742d4eb3df3bf3995ece3900000000"/>
-		<Metadata name="Role.СудьяСоревнований.Rights" id="2642170d-f725-466f-9201-9d8000839dd4.0" configVersion="fd381d1a034cd44e8e1576066186dcdf00000000"/>
-		<Metadata name="Subsystem.ПланированиеСоревнований" id="9c2c52a1-d6dc-52bc-be35-a41629196345" configVersion="3634a32a0403994483e8b5d61f63a83d00000000"/>
-		<Metadata name="Subsystem.РезультатыИОтчеты" id="6be2aaca-6688-5389-aa13-ae5659e54359" configVersion="ad7418ff26a37740ab164880c9cb6bf600000000"/>
-		<Metadata name="Subsystem.СправочникиСпорта" id="213d5310-8cd5-562b-90bc-c3cd36f2aaf6" configVersion="7fa4ce229cabb94c85f60654348c051400000000"/>
-		<Metadata name="Subsystem.УчастникиИСудейство" id="77cc8041-a216-5a8f-8304-3613b606b86b" configVersion="bf704620c035904286c01c683b33af8e00000000"/>
-		<Metadata name="Task.ЗадачаПодготовкиСоревнования" id="cf2cb68e-e147-5cef-a8f5-4cc607f91b49" configVersion="dcc09f9e042b3840b66840cafd7f494f00000000"/>
-		<Metadata name="Task.ЗадачаСудейства" id="2371dbb4-f56d-5474-b36b-15311c7b8c20" configVersion="3851ddb5cc39d049869c263893e4a3ad00000000"/>
+		<Metadata name="Language.Русский" id="ca013e8e-f475-41e5-9b51-5f1514fb5d85" configVersion="e99efece6f021e4ca6ef0a5a29e8c8e100000000"/>
+		<Metadata name="Report.ЗаявкиИДопуск" id="3dc50cb6-b11f-5fc2-a217-d4bf59ae0e6f" configVersion="ce484a2a1c377348a20edeed5e1621de00000000"/>
+		<Metadata name="Report.ЗаявкиИДопуск.Form.ПечатнаяФормаОтчета" id="8d1affe9-1afb-57eb-9ee3-5460093445a0" configVersion="377e80b9848a61468c97d97b49c0db8200000000"/>
+		<Metadata name="Report.ЗаявкиИДопуск.Form.ПечатнаяФормаОтчета.Form" id="8d1affe9-1afb-57eb-9ee3-5460093445a0.0" configVersion="d6e886a924815d4ea1d93ac76579b97b00000000"/>
+		<Metadata name="Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных" id="fd7358a9-abac-5743-b02c-d27277862719" configVersion="6235e716c0fec74b8a44719d90f6ddcf00000000"/>
+		<Metadata name="Report.ЗаявкиИДопуск.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="fd7358a9-abac-5743-b02c-d27277862719.0" configVersion="559a02c24a797e4da76280f54eaac55b00000000"/>
+		<Metadata name="Report.КалендарьСоревнований" id="c0f33ee3-0667-5993-8e57-1e7bf11ff493" configVersion="8db8beab40ee234d94f5e5fdcf3740f600000000"/>
+		<Metadata name="Report.КалендарьСоревнований.Form.ПечатнаяФормаОтчета" id="0d70119f-556f-52ac-bf27-dcd2d2612b50" configVersion="cac5cc0649e0f540833dcf906397f18900000000"/>
+		<Metadata name="Report.КалендарьСоревнований.Form.ПечатнаяФормаОтчета.Form" id="0d70119f-556f-52ac-bf27-dcd2d2612b50.0" configVersion="f2d5e2eb65e4b543b894885d4ba15e0700000000"/>
+		<Metadata name="Report.КалендарьСоревнований.Template.ОсновнаяСхемаКомпоновкиДанных" id="50af04c5-0f57-5d75-8728-4f3f809c9225" configVersion="8127ea8cd1aecc47890ed2498291437e00000000"/>
+		<Metadata name="Report.КалендарьСоревнований.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="50af04c5-0f57-5d75-8728-4f3f809c9225.0" configVersion="09bfe036e854134c98e89b4b9f407e2400000000"/>
+		<Metadata name="Report.КомандныйЗачет" id="d66b08ce-37f4-5665-965a-9c8dd3b96dd2" configVersion="3a19e8258ed97643a93f14c7515ba0f600000000"/>
+		<Metadata name="Report.КомандныйЗачет.Form.ПечатнаяФормаОтчета" id="7dd35563-79fd-5135-ba8c-ff3dbd145aca" configVersion="67b8864c5097274fa68d0198d01e78b800000000"/>
+		<Metadata name="Report.КомандныйЗачет.Form.ПечатнаяФормаОтчета.Form" id="7dd35563-79fd-5135-ba8c-ff3dbd145aca.0" configVersion="2f4c01e425b7fb4f8f9889b827190cd100000000"/>
+		<Metadata name="Report.КомандныйЗачет.Template.ОсновнаяСхемаКомпоновкиДанных" id="189f96d2-c5d5-5cfe-8266-815ffd28bbc4" configVersion="98184b034721504ea1ff543125e9478300000000"/>
+		<Metadata name="Report.КомандныйЗачет.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="189f96d2-c5d5-5cfe-8266-815ffd28bbc4.0" configVersion="799ce297189da84ea33ba62e945772e500000000"/>
+		<Metadata name="Report.ЛичныеРезультаты" id="70bbe1be-d5df-514e-bb03-04d352600d92" configVersion="e4e286268e1697468f9fd5ce810bd24c00000000"/>
+		<Metadata name="Report.ЛичныеРезультаты.Form.ПечатнаяФормаОтчета" id="0440ff1e-dc1d-57d4-9a6f-acc7a0644345" configVersion="7819e2ee60df9e4e8ad8fee3f038c63700000000"/>
+		<Metadata name="Report.ЛичныеРезультаты.Form.ПечатнаяФормаОтчета.Form" id="0440ff1e-dc1d-57d4-9a6f-acc7a0644345.0" configVersion="c62070871b304d4eadd2ba6a196f2d0600000000"/>
+		<Metadata name="Report.ЛичныеРезультаты.Template.ОсновнаяСхемаКомпоновкиДанных" id="90b5f514-f3f3-5a1e-af2f-76c5f4ec6a35" configVersion="66bacdfffc133f49a04fe810eb88d80900000000"/>
+		<Metadata name="Report.ЛичныеРезультаты.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="90b5f514-f3f3-5a1e-af2f-76c5f4ec6a35.0" configVersion="fd43d905b412c0408d7ef1166dd2365300000000"/>
+		<Metadata name="Report.РасписаниеИСудьи" id="2f4e9a10-b5f6-5836-937a-b2f618512964" configVersion="140a39932417834783be3a4342f56ee800000000"/>
+		<Metadata name="Report.РасписаниеИСудьи.Form.ПечатнаяФормаОтчета" id="59c4cee5-c886-5f98-bddb-a1edf76cf82a" configVersion="8e6eb6383b2d934f930d1adbc9bc653e00000000"/>
+		<Metadata name="Report.РасписаниеИСудьи.Form.ПечатнаяФормаОтчета.Form" id="59c4cee5-c886-5f98-bddb-a1edf76cf82a.0" configVersion="9b07073f79645f42be0d541a223e4fbb00000000"/>
+		<Metadata name="Report.РасписаниеИСудьи.Template.ОсновнаяСхемаКомпоновкиДанных" id="f7956aad-9cf8-5774-a226-d169e503c614" configVersion="b027922ff57548488c875372979227bb00000000"/>
+		<Metadata name="Report.РасписаниеИСудьи.Template.ОсновнаяСхемаКомпоновкиДанных.Template" id="f7956aad-9cf8-5774-a226-d169e503c614.0" configVersion="23d0aced4df9364db1a49c4e2449167c00000000"/>
+		<Metadata name="Role.АдминистраторСоревнований" id="d19d4adc-f25c-4cd1-a484-e55155b69889" configVersion="e657a815e4d9fc43963f78e036e1375b00000000"/>
+		<Metadata name="Role.АдминистраторСоревнований.Rights" id="d19d4adc-f25c-4cd1-a484-e55155b69889.0" configVersion="dfc690541d957b43a59c42afd581a26600000000"/>
+		<Metadata name="Role.ОрганизаторСоревнований" id="1412cbf6-f30f-433d-a8ac-4aefeb981aca" configVersion="258f280aa0b8ef49b239b2b36512a56f00000000"/>
+		<Metadata name="Role.ОрганизаторСоревнований.Rights" id="1412cbf6-f30f-433d-a8ac-4aefeb981aca.0" configVersion="293f2a6e868a284ea9a9157bb4c4855200000000"/>
+		<Metadata name="Role.СудьяСоревнований" id="2642170d-f725-466f-9201-9d8000839dd4" configVersion="95badc53cf25e3478b682d4326bbf67f00000000"/>
+		<Metadata name="Role.СудьяСоревнований.Rights" id="2642170d-f725-466f-9201-9d8000839dd4.0" configVersion="5079f5e986fa9b46b36e2bb31ba0600200000000"/>
+		<Metadata name="Subsystem.ПланированиеСоревнований" id="9c2c52a1-d6dc-52bc-be35-a41629196345" configVersion="29b5701d6f1fe9489dc5ebb80451e19500000000"/>
+		<Metadata name="Subsystem.РезультатыИОтчеты" id="6be2aaca-6688-5389-aa13-ae5659e54359" configVersion="7862c1388ee0aa4babc2d429a23df8c000000000"/>
+		<Metadata name="Subsystem.СправочникиСпорта" id="213d5310-8cd5-562b-90bc-c3cd36f2aaf6" configVersion="a6959ea2c9ee234fb43f57df2fa7382c00000000"/>
+		<Metadata name="Subsystem.УчастникиИСудейство" id="77cc8041-a216-5a8f-8304-3613b606b86b" configVersion="931e8b29311a8943b0fe20bcddd27b3c00000000"/>
+		<Metadata name="Task.ЗадачаПодготовкиСоревнования" id="cf2cb68e-e147-5cef-a8f5-4cc607f91b49" configVersion="91e0179ae6b03c448e23ab136ef4bc3200000000"/>
+		<Metadata name="Task.ЗадачаСудейства" id="2371dbb4-f56d-5474-b36b-15311c7b8c20" configVersion="42a9c2d8ff81dd4b92633853650ed95700000000"/>
 	</ConfigVersions>
 </ConfigDumpInfo>
